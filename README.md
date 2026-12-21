@@ -21,7 +21,7 @@ O objetivo deste projeto foi criar uma skill para o DIO Agent que possa auxiliar
 
 ## O que foi feito?  
 
-Mantendo toda a base do DIO Agent, foi criado uma skill adicional chamada [vulnerability-analysis](./skilss/vulnerability-analysis/skill.md) que especializa o DIO Agent para atuar como um analista de segurança defensiva. Em vez de responder de forma genérica, o agente segue um processo estruturado para identificar vulnerabilidades, explicar a exploração, avaliar impacto, probabilidade e severidade, e orientar a correção segura. Para que assim ele possa orientar o usuários com dúvidas de segurança da informação e formar profissionais capazes de pensar como analistas de segurança e vulnerabilidades.
+Mantendo toda a base do DIO Agent, foi criado uma skill adicional chamada [vulnerability-analysis](./skills/vulnerability-analysis/skill.md) que especializa o DIO Agent para atuar como um analista de segurança defensiva. Em vez de responder de forma genérica, o agente segue um processo estruturado para identificar vulnerabilidades, explicar a exploração, avaliar impacto, probabilidade e severidade, e orientar a correção segura. Para que assim ele possa orientar o usuários com dúvidas de segurança da informação e formar profissionais capazes de pensar como analistas de segurança e vulnerabilidades.
 
 Junto ao `SKILL.md` também foi feito um `README.md` que diferentemente da `SKILL.md`, que serve como o roteiro para o Agent, explica de forma organizada e adaptada para humanos o que é a skill, o que faz e quando ela é ativada. [README.md](./skills/vulnerability-analysis/README.md)
 
